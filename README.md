@@ -1,3 +1,10 @@
-# Java SE 基础、集合、多线程与 IO
+# Java 学习路线
 
-本仓库用于记录 Java 学习路线中这一阶段的笔记与练习。
+- [java-se](./java-se/)
+- [database](./database/)
+- [java-web](./java-web/)
+- [spring](./spring/)
+- [middleware](./middleware/)
+- [microservices](./microservices/)
+- [jvm](./jvm/)
+- [devops](./devops/)
