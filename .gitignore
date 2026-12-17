@@ -1,0 +1,17 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Java, Maven and Gradle
+*.class
+out/
+target/
+build/
+.gradle/
+
+# Local logs and OS files
+*.log
+Thumbs.db
+.DS_Store
