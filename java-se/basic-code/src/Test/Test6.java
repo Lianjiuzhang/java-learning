@@ -37,24 +37,24 @@ public class Test6 {
     //判断arr2在arr1中出现了几次
     //arr1：彩票号码
     //arr2：购买的号码
-    public static void getWinnerNumbers(int[] arr1, int[] arr2){
+    public static void getWinnerNumbers(int[] arr1, int[] arr2) {
         //判断前区中了几个
         int count1 = getCount(arr1, arr2, 0, 5);
         //判断后区中了几个
         int count2 = getCount(arr1, arr2, 5, 7);
 
         //判断中奖情况
-        if (count1 == 5 && count2 == 2){
+        if (count1 == 5 && count2 == 2) {
             System.out.println("一等奖");
-        } else if (count1 == 5 && count2 == 1){
+        } else if (count1 == 5 && count2 == 1) {
             System.out.println("二等奖");
-        } else if (count1 == 5 && count2 == 0 || count1 == 4 && count2 == 2){
+        } else if (count1 == 5 && count2 == 0 || count1 == 4 && count2 == 2) {
             System.out.println("三等奖");
-        } else if (count1 == 4 && count2 == 1 || count1 == 3 && count2 == 2){
+        } else if (count1 == 4 && count2 == 1 || count1 == 3 && count2 == 2) {
             System.out.println("四等奖");
-        } else if (count1 == 4 && count2 == 0 || count1 == 3 && count2 == 1 || count1 == 2 && count2 == 2){
+        } else if (count1 == 4 && count2 == 0 || count1 == 3 && count2 == 1 || count1 == 2 && count2 == 2) {
             System.out.println("五等奖");
-        } else if (count1 == 3 && count2 == 0 || count1 == 2 && count2 == 1 || count1 == 1 && count2 == 2 || count1 == 0 && count2 == 2 ){
+        } else if (count1 == 3 && count2 == 0 || count1 == 2 && count2 == 1 || count1 == 1 && count2 == 2 || count1 == 0 && count2 == 2) {
             System.out.println("六等奖");
         } else {
             System.out.println("很遗憾，没有中奖");
@@ -62,11 +62,11 @@ public class Test6 {
     }
 
     //判断前区或者后区中了几个
-    public static int getCount(int[] arr1, int[] arr2, int start, int end){
+    public static int getCount(int[] arr1, int[] arr2, int start, int end) {
         int count = 0;
-        for (int i = start; i < end; i++){
+        for (int i = start; i < end; i++) {
             boolean flag = contains(arr1, start, end, arr2[i]);
-            if (flag){
+            if (flag) {
                 count++;
             }
         }
@@ -80,17 +80,17 @@ public class Test6 {
         int[] arr = new int[7];
         //利用Scanner输入前区号码
         Scanner sc = new Scanner(System.in);
-        for (int i = 0; i < 5; ){
+        for (int i = 0; i < 5; ) {
             System.out.print("请输入第" + (i + 1) + "个前区号码:");
             int num = sc.nextInt();
             //范围
-            if (num < 1 || num > 35){
+            if (num < 1 || num > 35) {
                 System.out.println("输入的号码范围有误,请重新输入");
                 continue;
             }
             //唯一
             boolean flag = contains(arr, 0, 5, num);
-            if (flag){
+            if (flag) {
                 System.out.println("输入的号码已存在,请重新输入");
                 continue;
             }
@@ -98,17 +98,17 @@ public class Test6 {
             i++;
         }
         //利用Scanner输入后区号码
-        for (int i = 5; i < 7; ){
+        for (int i = 5; i < 7; ) {
             System.out.print("请输入第" + (i - 4) + "个后区号码:");
             int num = sc.nextInt();
             //范围
-            if (num < 1 || num > 12){
+            if (num < 1 || num > 12) {
                 System.out.println("输入的号码范围有误,请重新输入");
                 continue;
             }
             //唯一
             boolean flag = contains(arr, 5, 7, num);
-            if (flag){
+            if (flag) {
                 System.out.println("输入的号码已存在,请重新输入");
                 continue;
             }
@@ -117,6 +117,7 @@ public class Test6 {
         }
         return arr;
     }
+
     //利用Random随机,生成才彩票号码
     public static int[] createLotteryNumbers() {
         // 前区:1~35选5个号码(唯一)
