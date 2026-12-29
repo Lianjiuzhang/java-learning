@@ -208,7 +208,12 @@ public class 子类名 extends 父类名{
     public void 方法名(参数列表){
         //方法体
     }
-}
+}  
+继承底层原理：  
+![img_3.png](img_3.png)  
+虚方法：就是普通的成员方法，非final、非static、非private修饰的方法  
+**权限修饰符**：其实就是Java中的关键字，用来控制一个成员被访问的范围，从大到小依次为：public、protected、默认、private  
+
 ·**多态**：同一个方法，不同的实现，实现方法的调用  
 
 
